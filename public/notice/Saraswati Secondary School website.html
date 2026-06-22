@@ -1,0 +1,1483 @@
+<!DOCTYPE html>
+<!-- saved from url=(0022)http://localhost:8000/ -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saraswati Secondary School</title>
+
+    <link href="./Saraswati Secondary School website_files/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="./Saraswati Secondary School website_files/all.min.css">
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f5f7fb;
+            color: #333;
+        }
+
+        /* TOP BAR */
+        .topbar {
+            background: #c40000;
+            color: white;
+            text-align: center;
+            padding: 8px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        /* HEADER */
+        .main-header {
+            background: white;
+            padding: 25px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .school-title {
+            color: #0b2e83;
+            font-size: 32px;
+            font-weight: 800;
+            line-height: 1.2;
+        }
+
+        .school-address {
+            font-size: 18px;
+            color: #666;
+            margin-top: 5px;
+        }
+
+        .motto {
+            font-style: italic;
+            color: #888;
+            font-size: 14px;
+        }
+
+        .contact-details p {
+            margin-bottom: 2px;
+            font-size: 15px;
+        }
+
+        .contact-details i {
+            color: #0b2e83;
+            width: 20px;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            background: #002b88;
+            padding: 10px 0;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .navbar .nav-link {
+            color: white !important;
+            font-size: 16px;
+            margin-right: 15px;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        .navbar .nav-link:hover {
+            color: #d3f705 !important;
+        }
+
+        .btn-sims {
+            background: #d3f705;
+            color: #141111;
+            border: none;
+            padding: 8px 20px;
+            border-radius: 8px;
+            font-weight: bold;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        .btn-sims:hover {
+            background: #b8d604;
+            transform: scale(1.05);
+        }
+
+        /* FOOTER */
+        footer {
+            background: #001c55;
+            color: white;
+            padding: 60px 0 20px;
+            margin-top: 60px;
+        }
+
+        footer a {
+            color: #ccc;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        footer a:hover {
+            color: white;
+        }
+
+        /* FLOATING CONTACT */
+        .floating-contact {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            z-index: 9999;
+        }
+
+        .main-contact-btn {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: #0084ff;
+            color: white;
+            border: none;
+            font-size: 24px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            transition: 0.3s;
+        }
+
+        .contact-popup {
+            position: absolute;
+            bottom: 75px;
+            right: 0;
+            width: 280px;
+            background: white;
+            border-radius: 15px;
+            padding: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            display: none;
+            border: 1px solid #eee;
+        }
+
+        .contact-popup.active {
+            display: block;
+        }
+
+        .contact-person {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 8px;
+            border-radius: 10px;
+            color: #333;
+            text-decoration: none;
+        }
+
+        .contact-person:hover {
+            background: #f8f9fa;
+        }
+
+        .contact-person img {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        /* MOBILE OPTIMIZATION */
+        @media (max-width: 768px) {
+            .main-header {
+                text-align: center;
+            }
+
+            .header-row {
+                flex-direction: column;
+            }
+
+            .contact-details {
+                text-align: center !important;
+                margin-top: 20px;
+                border-top: 1px solid #eee;
+                padding-top: 15px;
+            }
+
+            .school-title {
+                font-size: 24px;
+            }
+
+            .d-flex-mobile {
+                flex-direction: column;
+                align-items: center !important;
+            }
+
+            .logo-img {
+                margin-right: 0 !important;
+                margin-bottom: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="topbar">
+        <i class="fa fa-bullhorn me-2"></i> Admission Open for Grade 11 (General &amp; Technical Stream)
+    </div>
+
+    <header class="main-header">
+        <div class="container">
+            <div class="row align-items-center header-row">
+
+                <div class="col-md-8">
+                    <div class="d-flex align-items-center d-flex-mobile">
+                        <img src="./Saraswati Secondary School website_files/logo_for_navbar.png" alt="School Logo" class="logo-img" style="width: 90px; height: 90px; object-fit: contain; margin-right: 20px;">
+                        <div>
+                            <h1 class="school-title mb-0">Shree Saraswati Secondary School</h1>
+                            <p class="school-address mb-0">Damak-9, Itabhatta, Jhapa</p>
+                            <span class="motto">"Discipline, Quality, Success"</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 text-end contact-details">
+                    <p><i class="fa fa-phone"></i> 023-582350</p>
+                    <p>
+                        <i class="fa fa-envelope"></i>
+                        <a href="mailto:saraswaatitechschool@gmail.com" class="text-decoration-none text-dark">saraswaatitechschool@gmail.com</a>
+                    </p>
+                    <p>
+                        <i class="fa fa-clock"></i>
+                        <span id="liveStatus" class="fw-bold text-warning">Closed</span> |
+                        <span id="liveTime">6:46:25</span>
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="http://localhost:8000/">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="http://localhost:8000/#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="http://localhost:8000/#streams">Streams</a></li>
+                   <li class="nav-item">
+    <a class="nav-link" href="http://localhost:8000/notice">Notice</a>
+</li>
+                    <li class="nav-item"><a class="nav-link" href="http://localhost:8000/#contact">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="http://localhost:8000/#gallery">Gallery</a></li>
+                </ul>
+                <a href="http://localhost:8000/sims" class="text-decoration-none">
+                    <button class="btn-sims">SIMS Portal</button>
+                </a>
+            </div>
+        </div>
+    </nav>
+    <div id="schoolCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#schoolCarousel" data-bs-slide-to="1" class=""></button>
+            <button type="button" data-bs-target="#schoolCarousel" data-bs-slide-to="2" class=""></button>
+            <button type="button" data-bs-target="#schoolCarousel" data-bs-slide-to="3"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active" data-bs-interval="4000">
+                <img src="./Saraswati Secondary School website_files/695138991_122321201378065107_3542984798679183939_n.jpg" class="d-block w-100" alt="School Building">
+                <div class="carousel-caption d-none d-md-block">
+                    <h2>Welcome to Saraswati Secondary School</h2>
+                    <p>Nurturing minds for a brighter future.</p>
+                </div>
+            </div>
+            <div class="carousel-item" data-bs-interval="4000">
+                <img src="./Saraswati Secondary School website_files/470188358_122137013276471829_5985281310954556817_n.jpg" class="d-block w-100" alt="Classroom">
+                <div class="carousel-caption d-none d-md-block">
+                    <h2>Excellence in Education</h2>
+                    <p>State of the art facilities and technical education.</p>
+                </div>
+            </div>
+            <div class="carousel-item" data-bs-interval="4000">
+                <img src="./Saraswati Secondary School website_files/612033863_122199594236471829_2300417416993233545_n.jpg" class="d-block w-100" alt="Students">
+                <div class="carousel-caption d-none d-md-block">
+                    <br>
+                    <br>
+
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#schoolCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#schoolCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+
+    <main>
+        
+<!-- HERO SLIDER -->
+<div id="heroSlider" class="carousel slide carousel-fade" data-bs-ride="carousel">
+
+    <!-- INDICATORS -->
+    <div class="carousel-indicators">
+        <button type="button" data-bs-target="#heroSlider" data-bs-slide-to="0" class="active" aria-current="true"></button>
+        <button type="button" data-bs-target="#heroSlider" data-bs-slide-to="1" class=""></button>
+        <button type="button" data-bs-target="#heroSlider" data-bs-slide-to="2" class=""></button>
+    </div>
+
+    <!-- SLIDES -->
+    <div class="carousel-inner">
+
+        <!-- SLIDE 1 -->
+        <div class="carousel-item active">
+
+            <div class="hero-slide">
+
+                <img src="./Saraswati Secondary School website_files/Slider_03.jpeg" class="d-block w-100 hero-img">
+
+                <div class="hero-overlay">
+
+                    <h1>Welcome to Saraswati Secondary School</h1>
+
+                    <p>
+                        Quality Education • Discipline • Innovation
+                    </p>
+
+                    <a href="http://localhost:8000/#gallery" class="btn btn-warning btn-lg mt-3">
+                        <i class="fa fa-image"></i> View Gallery
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- SLIDE 2 -->
+        <div class="carousel-item">
+
+            <div class="hero-slide">
+
+                <img src="./Saraswati Secondary School website_files/Slider_01.jpeg" class="d-block w-100 hero-img">
+
+                <div class="hero-overlay">
+
+                    <h1>Technical &amp; General Education</h1>
+
+                    <p>
+                        Preparing students for future success
+                    </p>
+
+                    <a href="http://localhost:8000/#streams" class="btn btn-primary btn-lg mt-3">
+                        Explore Streams
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- SLIDE 3 -->
+        <div class="carousel-item">
+
+            <div class="hero-slide">
+
+                <img src="./Saraswati Secondary School website_files/488691468_122160965006471829_8502950582241106936_n.jpg" class="d-block w-100 hero-img">
+
+                <div class="hero-overlay">
+
+                    <h1>School Gallery</h1>
+
+                    <p>
+                        Memories, Events &amp; Activities
+                    </p>
+
+                    <a href="http://localhost:8000/#gallery" class="btn btn-success btn-lg mt-3">
+                        Open Gallery
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- CONTROLS -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroSlider" data-bs-slide="prev">
+
+        <span class="carousel-control-prev-icon"></span>
+
+    </button>
+
+    <button class="carousel-control-next" type="button" data-bs-target="#heroSlider" data-bs-slide="next">
+
+        <span class="carousel-control-next-icon"></span>
+
+    </button>
+
+</div>
+
+<!-- ABOUT -->
+<section id="about" class="py-5 bg-light">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+
+            <h2 class="fw-bold display-5 text-primary">
+                About Our School
+            </h2>
+
+            <p class="text-muted">
+                Excellence in Education Since 2024 B.S.
+            </p>
+
+        </div>
+
+        <div class="card border-0 shadow-lg p-5">
+
+            <h3 class="fw-bold text-danger mb-4">
+                श्री सरस्वती माध्यमिक विद्यालय
+            </h3>
+
+            <p class="text-muted fs-5">
+                Saraswati Secondary School, located in Damak-9, Jhapa,
+                is one of the leading community schools dedicated to
+                providing quality education with discipline, innovation,
+                and practical learning.
+            </p>
+
+            <p class="text-muted">
+                The school offers both
+                <strong>General Stream</strong>
+                and
+                <strong>Technical Stream</strong>
+                programs under Nepal Government curriculum.
+            </p>
+
+            <!-- MISSION & VISION -->
+            <div class="row mt-4">
+
+                <div class="col-md-6 mb-3">
+
+                    <div class="about-box p-4 rounded shadow-sm">
+
+                        <h5 class="fw-bold text-primary">
+                            🎯 Our Mission
+                        </h5>
+
+                        <p class="mb-0 text-muted">
+                            To provide quality, practical and
+                            technology-based education for every student.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-6 mb-3">
+
+                    <div class="about-box p-4 rounded shadow-sm">
+
+                        <h5 class="fw-bold text-success">
+                            🌟 Our Vision
+                        </h5>
+
+                        <p class="mb-0 text-muted">
+                            To produce skilled, disciplined and
+                            responsible citizens for the nation.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- STATS -->
+            <div class="row mt-5 text-center">
+
+                <div class="col-md-4 mb-3">
+                    <div class="p-4 bg-primary text-white rounded shadow">
+                        <h2 class="fw-bold">500+</h2>
+                        <p class="mb-0">Students</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <div class="p-4 bg-success text-white rounded shadow">
+                        <h2 class="fw-bold">30+</h2>
+                        <p class="mb-0">Teachers</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <div class="p-4 bg-danger text-white rounded shadow">
+                        <h2 class="fw-bold">2</h2>
+                        <p class="mb-0">Streams</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- STREAMS -->
+<section id="streams" class="py-5 bg-light">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+
+            <h1 class="fw-bold text-primary">
+                Our Academic Streams
+            </h1>
+
+            <p class="text-muted">
+                Technical and General Education Programs
+            </p>
+
+        </div>
+
+        <div class="row g-4">
+
+            <!-- TECHNICAL STREAM -->
+            <div class="col-md-6">
+
+                <div class="stream-card technical">
+
+                    <div class="stream-header">
+
+                        <i class="fa fa-computer fa-3x"></i>
+
+                        <h2 class="mt-3">
+                            Technical Stream
+                        </h2>
+
+                    </div>
+
+                    <div class="stream-body">
+
+                        <h5 class="text-danger fw-bold">
+                            Computer Engineering Subjects
+                        </h5>
+
+                        <ul>
+
+                            <li>Web Designing</li>
+                            <li>DBMS (Database Management System)</li>
+                            <li>Electro System</li>
+                            <li>Microprocessor</li>
+                            <li>Fundamentals of Computer</li>
+                            <li>Hardware &amp; Networking</li>
+                            <li>C Programming</li>
+                            <li>Object Oriented Programming (OOP)</li>
+                            <li>Computer Repairing</li>
+                            <li>Practical Lab Classes</li>
+                            <li>Project Work &amp; Viva</li>
+
+                        </ul>
+
+                        <h5 class="text-primary mt-4">
+                            Facilities
+                        </h5>
+
+                        <ul>
+                            <li>AC Computer Lab</li>
+                            <li>High Speed Internet</li>
+                            <li>High Speed PCs</li>
+                            <li>Interactive Panel Board</li>
+                        </ul>
+
+                        <div class="mt-4">
+
+                            <span class="badge bg-primary p-2">
+                                Theory 50 Marks &amp; Practical 50 Marks
+                            </span>
+
+                            <span class="badge bg-success p-2">
+                                SEE Preparation
+                            </span>
+
+                            <span class="badge bg-success p-2">
+                                SLC Preparation
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- GENERAL STREAM -->
+            <div class="col-md-6">
+
+                <div class="stream-card general">
+
+                    <div class="stream-header">
+
+                        <i class="fa fa-book fa-3x"></i>
+
+                        <h2 class="mt-3">
+                            General Stream
+                        </h2>
+
+                    </div>
+
+                    <div class="stream-body">
+
+                        <h5 class="text-danger fw-bold">
+                            General Education Subjects
+                        </h5>
+
+                        <ul>
+
+                            <li>Compulsory English</li>
+                            <li>Compulsory Nepali</li>
+                            <li>Mathematics</li>
+                            <li>Optional Mathematics</li>
+                            <li>Science</li>
+                            <li>Social Studies</li>
+                            <li>Health &amp; Population</li>
+                            <li>Accountancy</li>
+                            <li>Economics</li>
+                            <li>Business Studies</li>
+                            <li>Computer Education</li>
+
+                        </ul>
+
+                        <h5 class="text-success mt-4">
+                            Facilities
+                        </h5>
+
+                        <ul>
+                            <li>High Speed Internet</li>
+                            <li>High Speed PCs</li>
+                            <li>Interactive Panel Board</li>
+                        </ul>
+
+                        <div class="mt-4">
+
+                            <span class="badge bg-warning text-dark p-2">
+                                Government Curriculum
+                            </span>
+
+                            <span class="badge bg-info p-2">
+                                SEE Preparation
+                            </span>
+
+                            <span class="badge bg-info p-2">
+                                SLC Preparation
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- NOTICE SECTION -->
+<section id="notice" class="py-5">
+
+    <div class="container">
+
+        <!-- TITLE -->
+        <div class="text-center mb-5">
+            <h1 class="fw-bold text-primary">Latest Notices</h1>
+            <p class="text-muted">Stay updated with latest school announcements</p>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- NOTICE 1 -->
+            <div class="col-md-6">
+
+                <div class="card shadow-sm border-0 h-100">
+
+                    <div class="card-header bg-primary text-white fw-bold">
+                        📢 14 MAY
+                    </div>
+
+                    <div class="card-body">
+
+                        <h4 class="fw-bold">
+                            Admission Open for Grade 11
+                        </h4>
+
+                        <p class="text-muted">
+                            Admission is now open for <b>Science, Management and Technical streams</b>.
+                            Interested students can contact the school administration or visit office.
+                        </p>
+
+                        <a href="https://www.facebook.com/saraswatidamak2024" target="_blank" class="btn btn-primary btn-sm">
+
+                            Contact Now
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- NOTICE 2 -->
+            <div class="col-md-6">
+
+                <div class="card shadow-sm border-0 h-100">
+
+                    <div class="card-header bg-success text-white fw-bold">
+                        📅 21 jestha
+                    </div>
+
+                    <div class="card-body">
+
+                        <h4 class="fw-bold">
+                            Monthly Examination Notice
+                        </h4>
+
+                        <p class="text-muted">
+                            Monthly test for Class <b>9 and 10</b> will start from <b>21st Jestha</b>.
+                            Students are requested to prepare well.
+                        </p>
+ <a href="http://localhost:8000/notices/monthly-test.jpg" onclick="openLightbox(this.href); return false;" class="btn btn-success btn-sm">
+
+    View Detail
+
+</a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+    <div class="card shadow-sm mb-3">
+    <div class="card-body">
+        <h5>🎓 Entrance Open for +2 (Technical &amp; General)</h5>
+
+        <p>Apply now for academic session 2026.</p>
+
+        <a href="http://localhost:8000/entrance-form" class="btn btn-primary btn-sm">
+            Apply Now
+        </a>
+    </div>
+</div>
+
+</section>
+<!-- PRINCIPAL MESSAGE -->
+<section class="py-5 bg-light" id="principal-message">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+
+            <h2 class="fw-bold display-5 text-primary">
+                Principal's Message
+            </h2>
+
+            <p class="text-muted">
+                Message from School Administration
+            </p>
+
+        </div>
+
+        <div class="row align-items-center">
+
+            <!-- IMAGE -->
+            <div class="col-lg-4 mb-4 text-center">
+
+                <img src="./Saraswati Secondary School website_files/498139095_3945976865619206_152926212175229881_n.jpg" class="img-fluid rounded-circle shadow-lg border border-5 border-primary" style="width:300px;height:300px;object-fit:cover;">
+
+                <h3 class="mt-4 fw-bold text-danger">
+                    Sitaram Dhakal
+                </h3>
+
+                <p class="text-muted fs-5">
+                    Principal
+                </p>
+
+            </div>
+
+            <!-- MESSAGE -->
+            <div class="col-lg-8">
+
+                <div class="card border-0 shadow-lg p-5">
+
+                    <i class="fa fa-quote-left fa-3x text-primary mb-4"></i>
+
+                    <p class="fs-5 text-muted" style="line-height:2;">
+
+                        सामुदायिक विद्यालयबाट पनि उत्कृष्ट (१००%) नतिजा
+                        निकाल्न सकिन्छ भन्ने कुरालाई हाम्रा मेधावी
+                        विद्यार्थीहरुले प्रमाणित गरेर देखाएका छन्।
+
+                    </p>
+
+                    <p class="fs-5 text-muted" style="line-height:2;">
+
+                        सम्पूर्ण विद्यार्थीहरूलाई हार्दिक बधाई तथा
+                        उज्ज्वल भविष्यको शुभकामना।
+
+                    </p>
+
+                    <!-- RESULT BOX -->
+                    <div class="row mt-5">
+
+                        <div class="col-md-4 mb-3">
+
+                            <div class="result-box bg-primary text-white">
+
+                                <h2 class="fw-bold">31</h2>
+
+                                <p>GPA 3.6 Above</p>
+
+                            </div>
+
+                        </div>
+
+                        <div class="col-md-4 mb-3">
+
+                            <div class="result-box bg-success text-white">
+
+                                <h2 class="fw-bold">15</h2>
+
+                                <p>GPA 3.2 - 3.6</p>
+
+                            </div>
+
+                        </div>
+
+                        <div class="col-md-4 mb-3">
+
+                            <div class="result-box bg-danger text-white">
+
+                                <h2 class="fw-bold">2</h2>
+
+                                <p>GPA 2.8 - 3.2</p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="mt-4">
+
+                        <a href="https://www.facebook.com/sitaram.dhakal.79" target="_blank" class="btn btn-primary btn-lg">
+
+                            <i class="fab fa-facebook"></i>
+                            Contact Principal
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- IMAGE ALBUM SECTION -->
+<section id="gallery" class="py-5">
+    <div class="container">
+
+        <h2 class="text-center fw-bold mb-4">School Gallery</h2>
+        <p class="text-center text-muted mb-5">Memories, Events &amp; Activities</p>
+
+        <div class="row g-4">
+
+            <!-- 📘 ALBUM 1 -->
+            <div class="col-md-6 col-lg-3">
+                <div class="album-card shadow-sm rounded overflow-hidden">
+                    <div class="row g-1">
+
+                        <img src="./Saraswati Secondary School website_files/698425966_122211098516471829_4977345412148393704_n.jpg" class="col-6 album-img" onclick="openLightbox(this.src)">
+
+                        <img src="./Saraswati Secondary School website_files/679376853_122209864244471829_2761496242004741437_n.jpg" class="col-6 album-img" onclick="openLightbox(this.src)">
+
+                        <img src="./Saraswati Secondary School website_files/681619506_122209864232471829_7378510547841028293_n.jpg" class="col-6 album-img" onclick="openLightbox(this.src)">
+
+                        <img src="./Saraswati Secondary School website_files/669412448_122208409340471829_6495920143206698538_n.jpg" class="col-6 album-img" onclick="openLightbox(this.src)">
+                    </div>
+
+                    <div class="p-2 text-center bg-white">
+                        <h6 class="mb-0 fw-bold">School Life</h6>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 📗 ALBUM 2 -->
+            <div class="col-md-6 col-lg-3">
+                <div class="album-card shadow-sm rounded overflow-hidden">
+                    <div class="row g-1">
+
+                        <img src="./Saraswati Secondary School website_files/474738511_122145718520471829_5100416120980885691_n.jpg" class="col-6 album-img" onclick="openLightbox(this.src)">
+
+                        <img src="./Saraswati Secondary School website_files/604653625_122198031764471829_4322997762898702699_n.jpg" class="col-6 album-img" onclick="openLightbox(this.src)">
+
+                        <img src="./Saraswati Secondary School website_files/599937453_122302046498065107_1130525950421671663_n.jpg" class="col-6 album-img" onclick="openLightbox(this.src)">
+
+                        <img src="./Saraswati Secondary School website_files/472814245_122235804260065107_2627900727742071093_n.jpg" class="col-6 album-img" onclick="openLightbox(this.src)">
+                    </div>
+
+                    <div class="p-2 text-center bg-white">
+                        <h6 class="mb-0 fw-bold">Sports Events</h6>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 📙 ALBUM 3 -->
+            <div class="col-md-6 col-lg-3">
+                <div class="album-card shadow-sm rounded overflow-hidden">
+                    <div class="row g-1">
+
+                        <img src="./Saraswati Secondary School website_files/687845797_122210518070471829_5282300385919519004_n.jpg" class="col-6 album-img" onclick="openLightbox(this.src)">
+
+                        <img src="./Saraswati Secondary School website_files/587116098_122194894154471829_8550489878667257831_n.jpg" class="col-6 album-img" onclick="openLightbox(this.src)">
+
+                        <img src="./Saraswati Secondary School website_files/470132668_122137010846471829_1547640675102535764_n.jpg" class="col-6 album-img" onclick="openLightbox(this.src)">
+
+                        <img src="./Saraswati Secondary School website_files/469866371_122136328262471829_4254326454195232491_n.jpg" class="col-6 album-img" onclick="openLightbox(this.src)">
+                    </div>
+
+                    <div class="p-2 text-center bg-white">
+                        <h6 class="mb-0 fw-bold">LAB</h6>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 📕 ALBUM 4 -->
+            <div class="col-md-6 col-lg-3">
+                <div class="album-card shadow-sm rounded overflow-hidden">
+                    <div class="row g-1">
+
+                        <img src="./Saraswati Secondary School website_files/612033863_122199594236471829_2300417416993233545_n(1).jpg" class="col-6 album-img" onclick="openLightbox(this.src)">
+
+                        <img src="./Saraswati Secondary School website_files/611944025_122199594248471829_6419242252070792970_n.jpg" class="col-6 album-img" onclick="openLightbox(this.src)">
+
+                        <img src="./Saraswati Secondary School website_files/471916981_122140686842471829_6444518070151914644_n.jpg" class="col-6 album-img" onclick="openLightbox(this.src)">
+
+                        <img src="./Saraswati Secondary School website_files/648896416_122205286172471829_3043592198061132354_n.jpg" class="col-6 album-img" onclick="openLightbox(this.src)">
+                    </div>
+
+                    <div class="p-2 text-center bg-white">
+                        <h6 class="mb-0 fw-bold">School Events,tours</h6>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact-info" class="py-5">
+
+    <div class="container">
+
+        <h2 class="text-center mb-4">
+            Contact Our School
+        </h2>
+
+        <div class="row g-4">
+
+            <!-- PHONE -->
+            <div class="col-md-4">
+
+                <div class="card shadow-sm p-4 text-center">
+
+                    <i class="fa fa-phone fa-2x mb-3 text-primary"></i>
+
+                    <a href="tel:023570620" class="btn btn-primary mb-2">
+
+                        Call 023-570620
+
+                    </a>
+
+                    <a href="tel:9852675320" class="btn btn-success">
+
+                        Call 9852675320
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- EMAIL -->
+            <div class="col-md-4">
+
+                <div class="card shadow-sm p-4 text-center">
+
+                    <i class="fa fa-envelope fa-2x mb-3 text-danger"></i>
+
+                    <a href="mailto:saraswatitechschool@gmail.com" class="btn btn-danger">
+
+                        Send Email
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- OFFICE -->
+            <div class="col-md-4">
+
+                <div class="card shadow-sm p-4 text-center">
+
+                    <i class="fa fa-clock fa-2x mb-3 text-success"></i>
+
+                    <p>
+                        <span id="officeStatus">🔴 Closed</span>
+                    </p>
+
+                    <p>
+                        <span id="liveTime"></span>
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT FORM -->
+<section id="contact-form" class="py-5 bg-light">
+
+    <div class="container">
+
+        <h3 class="text-center mb-4">
+            Send Us a Message
+        </h3>
+
+        <div class="row justify-content-center">
+
+            <div class="col-md-8">
+
+                <form method="POST" action="http://localhost:8000/contact-message">
+
+                    <input type="hidden" name="_token" value="24eVEr2RumXZCjIk36e5fdrSqBmRK89awopAdotZ" autocomplete="off">
+                    <div class="mb-3">
+                        <label>Name</label>
+                        <input type="text" class="form-control" name="name" required="">
+                    </div>
+
+                    <div class="mb-3">
+                        <label>Email</label>
+                        <input type="email" class="form-control" name="email" required="">
+                    </div>
+
+                    <div class="mb-3">
+                        <label>Message</label>
+                        <textarea class="form-control" rows="4" name="message" required=""></textarea>
+                    </div>
+
+                    <button class="btn btn-primary w-100">
+                        Send Message
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- STYLES -->
+<style>
+    .lightbox {
+    display: none;
+    position: fixed;
+    z-index: 99999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.9);
+    justify-content: center;
+    align-items: center;
+}
+
+.lightbox img {
+    max-width: 90%;
+    max-height: 90%;
+    border-radius: 10px;
+    box-shadow: 0 0 25px rgba(255,255,255,0.2);
+}
+    .album-card {
+    background: #fff;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.album-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.album-img {
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+    transition: 0.3s;
+}
+
+.album-img:hover {
+    transform: scale(1.1);
+}
+.gallery-img {
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.gallery-img:hover {
+    transform: scale(1.05);
+}
+.hero-slide{
+    position:relative;
+}
+
+.hero-img{
+    height:650px;
+    object-fit:cover;
+    filter:brightness(60%);
+}
+
+.hero-overlay{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    text-align:center;
+    color:white;
+    width:90%;
+}
+
+.hero-overlay h1{
+    font-size:60px;
+    font-weight:800;
+    text-shadow:0 5px 15px rgba(0,0,0,0.5);
+}
+
+.hero-overlay p{
+    font-size:22px;
+    margin-top:15px;
+}
+
+.about-box{
+    background:#f8f9fa;
+}
+
+.stream-card{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+    transition:.3s;
+    height:100%;
+}
+
+.stream-card:hover{
+    transform:translateY(-8px);
+}
+
+.stream-header{
+    background:#002b88;
+    color:white;
+    text-align:center;
+    padding:35px;
+}
+
+.general .stream-header{
+    background:#00804b;
+}
+
+.stream-body{
+    padding:30px;
+}
+
+.stream-body ul li{
+    margin-bottom:12px;
+    font-size:17px;
+}
+
+.notice-card{
+    background:white;
+    border-radius:20px;
+    display:flex;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+.notice-date{
+    width:120px;
+    background:#0d6efd;
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:28px;
+    font-weight:bold;
+}
+
+.notice-content{
+    padding:30px;
+}
+
+.gallery-img{
+    width:100%;
+    height:260px;
+    object-fit:cover;
+    border-radius:18px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.15);
+    transition:.3s;
+}
+
+.gallery-img:hover{
+    transform:scale(1.03);
+}
+
+.result-box{
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+    transition:.3s;
+}
+
+.result-box:hover{
+    transform:translateY(-5px);
+}
+
+@media(max-width:768px){
+
+    .hero-img{
+        height:450px;
+    }
+
+    .hero-overlay h1{
+        font-size:34px;
+    }
+
+    .hero-overlay p{
+        font-size:16px;
+    }
+
+}
+
+</style>
+
+<script>
+function openLightbox(src) {
+    document.getElementById("lightboxImg").src = src;
+    document.getElementById("lightbox").style.display = "flex";
+}
+
+function closeLightbox() {
+    document.getElementById("lightbox").style.display = "none";
+}
+</script>
+<!-- LIGHTBOX MODAL -->
+<div id="lightbox" class="lightbox" onclick="closeLightbox()">
+    <img id="lightboxImg" src="http://localhost:8000/" alt="Preview">
+</div>
+<!-- OFFICE STATUS SCRIPT -->
+<script>
+
+function updateOfficeStatus() {
+
+    const now = new Date();
+
+    const day = now.getDay();
+    const hours = now.getHours();
+
+    const time = now.toLocaleTimeString();
+
+    let status = "";
+
+    if(day >= 1 && day <= 5){
+
+        if(hours >= 9 && hours < 16){
+            status = "🟢 Open Now";
+        }else{
+            status = "🔴 Closed";
+        }
+
+    }else{
+        status = "🔴 Weekend";
+    }
+
+    document.getElementById("officeStatus").innerText = status;
+    document.getElementById("liveTime").innerText = "⏰ " + time;
+
+}
+
+setInterval(updateOfficeStatus,1000);
+updateOfficeStatus();
+
+</script>
+
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <h5 class="fw-bold mb-3">About School</h5>
+                    <p class="small text-light-50">Our school is committed to providing quality education with both
+                        technical and general streams, shaping future leaders with discipline and excellence.</p>
+                    <div class="mt-3">
+                        <a href="https://facebook.com/saraswatidamak2024" target="_blank" class="btn btn-outline-light btn-sm me-2"><i class="fab fa-facebook"></i></a>
+                        <a href="http://localhost:8000/#" target="_blank" class="btn btn-outline-light btn-sm"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4 px-md-5">
+                    <h5 class="fw-bold mb-3">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="http://localhost:8000/#">Academic Calendar</a></li>
+                        <li><a href="http://localhost:8000/#">Online Admission</a></li>
+                        <li><a href="http://localhost:8000/#">Results</a></li>
+                        <li><a href="http://localhost:8000/#">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="fw-bold mb-3">Location</h5>
+                    <p class="small mb-2">📍 Damak-9, Jhapa, Nepal</p>
+                    <iframe src="./Saraswati Secondary School website_files/embed.html" width="100%" height="120" style="border:0; border-radius: 10px;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+            <div class="text-center mt-5 pt-3 border-top border-secondary">
+                <p class="small mb-0 opacity-50">© 2026 Shree Saraswati Secondary School. All
+                    Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="floating-contact">
+        <div class="contact-popup" id="contactPopup">
+            <h6 class="text-center fw-bold text-primary mb-3">Need Help? Contact Us</h6>
+            <a href="https://facebook.com/sitaram.dhakal.79" class="contact-person" target="_blank">
+                <img src="./Saraswati Secondary School website_files/668778871_4276004269283129_4529557021664540808_n.jpg" alt="Principal" onerror="this.src=&#39;https://ui-avatars.com/api/?name=Sitaram+Dhakal&#39;">
+                <div>
+                    <h6>Principal</h6>
+                    <p class="small mb-0">Sitaram Dhakal</p>
+                </div>
+            </a>
+            <!-- Vice Principal -->
+            <a class="contact-person" href="https://www.facebook.com/bhagirath.mishra.794528" target="_blank">
+                <img src="./Saraswati Secondary School website_files/670401375_122281274024019823_2429658297351313191_n.jpg">
+                <div>
+                    <h6>Vice Principal</h6>
+                    <p>Bhagirath Mishra</p>
+                </div>
+            </a> <!-- +2 Coordinator --> <a class="contact-person" href="https://www.facebook.com/shiva.dhakal.106" target="_blank"> <img src="./Saraswati Secondary School website_files/394567189_3001426513325832_988318332209416150_n.jpg">
+                <div>
+                    <h6>+2 Coordinator</h6>
+                    <p>Shiva Dhakal</p>
+                </div>
+            </a> <!-- Technical Coordinator --> <a class="contact-person" href="https://www.facebook.com/dip.dahal.3" target="_blank"> <img src="./Saraswati Secondary School website_files/497676044_9724079691033474_7384596738558766328_n.jpg">
+                <div>
+                    <h6>Technical Coordinator</h6>
+                    <p>Dip Dahal</p>
+                </div>
+            </a> <!-- Captain --> <a class="contact-person" href="https://www.facebook.com/apsonkhanal07" target="_blank"> <img src="./Saraswati Secondary School website_files/610648201_18445331470102975_1375783332683487733_n.jpg">
+                <div>
+                    <h6>School Captain</h6>
+                    <p>Apson Khanal</p>
+                </div>
+            </a>
+            <a href="https://facebook.com/basanta.capaga.im" class="contact-person" target="_blank">
+                <img src="./Saraswati Secondary School website_files/612171691_18034937771760498_2953783490658242848_n.webp" alt="Vice Captain" onerror="this.src=&#39;https://ui-avatars.com/api/?name=Basanta+C&#39;">
+                <div>
+                    <h6>Vice Captain</h6>
+                    <p class="small mb-0">Basanta Chapagain</p>
+                </div>
+            </a>
+        </div>
+        <button class="main-contact-btn" onclick="toggleContact()">
+            <i class="fab fa-facebook-messenger"></i>
+        </button>
+    </div>
+
+    <script src="./Saraswati Secondary School website_files/bootstrap.bundle.min.js.download"></script>
+
+    <script>
+        function toggleContact() {
+            document.getElementById('contactPopup').classList.toggle('active');
+        }
+
+        function updateTimeAndStatus() {
+            const now = new Date();
+            const day = now.getDay();
+            const hours = now.getHours();
+            const minutes = now.getMinutes().toString().padStart(2, '0');
+            const seconds = now.getSeconds().toString().padStart(2, '0');
+
+            document.getElementById("liveTime").innerText = `${hours}:${minutes}:${seconds}`;
+
+            // Status logic
+            let statusEl = document.getElementById("liveStatus");
+            if (day === 6) { // Saturday
+                statusEl.innerText = "Closed (Holiday)";
+                statusEl.className = "fw-bold text-danger";
+            } else if (hours >= 10 && hours < 16) {
+                statusEl.innerText = "Open Now";
+                statusEl.className = "fw-bold text-success";
+            } else {
+                statusEl.innerText = "Closed";
+                statusEl.className = "fw-bold text-warning";
+            }
+        }
+
+        setInterval(updateTimeAndStatus, 1000);
+        updateTimeAndStatus();
+    </script>
+
+
+
+
+<audio class="audio-output" style="display: none;"></audio><div id="volume-booster-visusalizer">
+                    <div class="sound">
+                        <div class="sound-icon"></div>
+                        <div class="sound-wave sound-wave_one"></div>
+                        <div class="sound-wave sound-wave_two"></div>
+                        <div class="sound-wave sound-wave_three"></div>
+                    </div>
+                    <div class="segments-box">
+                        <div data-range="1-20" class="segment"><span></span></div>
+                        <div data-range="21-40" class="segment"><span></span></div>
+                        <div data-range="41-60" class="segment"><span></span></div>
+                        <div data-range="61-80" class="segment"><span></span></div>
+                        <div data-range="81-100" class="segment"><span></span></div>
+                    </div>
+                </div></body></html>
